@@ -13,6 +13,6 @@ This package includes a GitHub Actions workflow for building the Android starter
 
 ## Important
 - This builds the companion-app prototype only.
-- It can select a video, create/share an editing checklist, and attempt to share the video to InShot.
+- It can select a video, create/share an editing checklist, open the editing brief in ChatGPT, and attempt to share the video to InShot.
 - It does NOT remotely control InShot's timeline, trimming, effects, captions, or export. InShot has no public API for those controls.
 - A successful cloud build does not mean InShot's share intent is supported on every app version/device.
