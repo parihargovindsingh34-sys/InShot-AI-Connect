@@ -3,6 +3,7 @@
 ## Included
 - Pick a video from Android storage.
 - Write and share an editing checklist.
+- Open the editing brief in the ChatGPT app or ChatGPT in a browser.
 - Try to share the video to InShot using Android's standard share intent.
 
 ## Important limitation
